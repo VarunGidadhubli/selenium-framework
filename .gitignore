@@ -1,14 +1,15 @@
-# Eclipse
+# TestNG generated reports
+test-output/
+
+# Build output
+target/
+
+# IDE files
 .classpath
 .project
 .settings/
-
-# Maven
-target/
+.idea/
+*.iml
 
 # Logs
-.log
-
-# IDEs
-.idea/
-.iml
+*.log
