@@ -7,8 +7,8 @@
 target/
 
 # Logs
-*.log
+.log
 
 # IDEs
 .idea/
-*.iml
+.iml
